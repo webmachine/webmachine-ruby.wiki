@@ -4,4 +4,4 @@ Here is the list of apps using webmachine-ruby. The wiki is publicly editable, s
 >The Cryptosphere is a global peer-to-peer cryptosystem for publishing and securely distributing content anonymously with no central point of failure. 
 
 #### [GiddyUp](https://github.com/basho/giddyup)
-> GiddyUp is the visual scorecard for [riak_test](https://github.com/basho/riak_test). GiddyUp provides two services, seeding riak_test with the list of tests which should be run for each platform, and receiving tests results and logs via a REST interface. The results are presented in a UI driven by Ember.js.
+> [GiddyUp](http://giddyup.basho.com) is the visual scorecard for [riak_test](https://github.com/basho/riak_test). GiddyUp provides two services, seeding riak_test with the list of tests which should be run for each platform, and receiving tests results and logs via a REST interface. The results are presented in a UI driven by Ember.js.
