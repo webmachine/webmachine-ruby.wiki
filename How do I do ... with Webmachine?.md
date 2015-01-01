@@ -8,3 +8,32 @@ def finish_request
 end
 
 ```
+
+# Return a 201 from a PUT
+
+```ruby
+def allowed_methods
+  ["PUT"]
+end
+
+def content_types_accepted
+  [["application/json", :from_json]]
+end
+
+def resource_exists?
+  widget
+end
+
+def from_json
+  response_code = widget ? 200 : 201
+  # create or update widget...
+  response_code
+end
+
+private
+
+def widget
+  @widget ||= Widget.find(request.path_info[:id])
+end
+
+```
