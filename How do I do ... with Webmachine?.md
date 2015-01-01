@@ -37,3 +37,11 @@ def widget
 end
 
 ```
+
+# Implement cookie based authentication
+
+```ruby
+def is_authorized?
+  # Implement any logic you like here, return truthy or falsey
+end
+```
