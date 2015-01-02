@@ -3,8 +3,10 @@
 ```ruby
 
 def finish_request
+  response.headers['Access-Control-Allow-Headers'] = 'Origin, X-Requested-With, Content-Type, ...'
   response.headers['Access-Control-Allow-Origin'] = '*'
-  response.headers['Access-Control-Allow-Headers'] = '.....'
+  response.headers['Access-Control-Allow-Methods'] = 'GET, POST, PUT, DELETE'
+  end
 end
 
 ```
