@@ -20,7 +20,7 @@
 
         $ git push origin HEAD:1.3-stable
         # or
-        $ git checkout 1.3-stable; git merge master; git push origin
+        $ git checkout 1.3-stable; git merge master; git push origin; git checkout master
 
 7. Build the gem. Looking at the output, ensure no transient artifacts (bundler gems, etc) are included.
 
