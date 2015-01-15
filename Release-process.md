@@ -5,7 +5,7 @@
 2. Edit the version in `lib/webmachine/version.rb`.
 3. Commit both files (commit message is just a suggestion).
 
-        $ git add RELEASE_NOTES.md lib/webmachine/version.rb
+        $ git add CHANGELOG.md lib/webmachine/version.rb
         $ git commit -m "Version 1.3.1"
 
 4. Tag the release, preferably using a signed annotation.
